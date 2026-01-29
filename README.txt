@@ -1,0 +1,1 @@
+Run code by shift right clicking on the folder which contains the bookprojectfinal.lua and the csv file. Then find the option "Open Powershell Window Here" and click on it. Then type ".\lua .\bookprojectfinal.lua" without the quotations and enter the command "find book", "add", "remove", or "stop".
